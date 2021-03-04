@@ -1,6 +1,6 @@
 Welcome to the ldms-test wiki!
 
-* [Functional Verification Test Plan](Functional Verification Test Plan)
-* System Verification Test Plan
+* [Functional Verification Test Plan](https://github.com/ovis-hpc/ldms-test/wiki/Functional-Verification-Test-Plan)
+* [System Test Plan](https://github.com/ovis-hpc/ldms-test/wiki/System-Test-Plan)
 * Performance Test Plan
 * Resiliency Test Plan
